@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Fallback CSP for hosts that can't send headers. Real headers live in _headers / vercel.json. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>David's Barber Shop · Walk-in barber on Williams Dr, Georgetown TX</title>
+  <meta name="description" content="Old-school walk-in barber shop on Williams Drive in Georgetown, Texas. Posted prices, no appointment needed. Open Tuesday to Saturday from 7 AM. Call (512) 930-1870.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#0d1b2e">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/big-shoulders-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <aside class="demo-bar" aria-label="About this demo"><p>Demo concept, not yet the shop's official site. Prices marked <span aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are placeholders to confirm with David's.</p></aside>
+
+  <header class="site-header" data-header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="David's Barber Shop, home">
+        <span class="brand-top">David's</span>
+        <span class="brand-bottom">Barber Shop</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="visually-hidden">Menu</span>
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary" data-nav>
+        <ul>
+          <li><a href="#prices">Prices</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#shop">The shop</a></li>
+          <li><a href="#visit">Hours &amp; map</a></li>
+          <li><a class="btn btn-red btn-small" href="tel:+15129301870">Call (512) 930-1870</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="status reveal" data-status aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-status-text>Open Tue–Fri 7 AM–5 PM, Sat 7 AM–noon</span>
+          </p>
+          <h1 class="display" id="hero-title">
+            <span class="line reveal">Walk in.</span>
+            <span class="line reveal">Take a number.</span>
+            <span class="line reveal line-red">Walk out sharp.</span>
+          </h1>
+          <p class="lede reveal">An old-school barber shop on Williams Drive. No app, no appointment, no surprise at the register. Grab a ticket, sit down, and catch up with the regulars.</p>
+          <div class="hero-ctas reveal">
+            <a class="btn btn-red" href="tel:+15129301870">Call the shop</a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=David%27s+Barber+Shop+3010+Williams+Dr+%23228+Georgetown+TX+78628" rel="noopener noreferrer" target="_blank">Get directions<span class="visually-hidden"> (opens Google Maps in a new tab)</span></a>
+          </div>
+        </div>
+
+        <figure class="hero-photo reveal">
+          <img src="assets/img/photos/barbers-at-work-bw.webp" width="1087" height="685" alt="Black and white photo inside David's Barber Shop: barbers cutting hair in classic chairs, a deer mount and framed baseball jerseys on the walls." fetchpriority="high">
+          <div class="ticket" aria-hidden="true">
+            <span class="ticket-label">Now serving</span>
+            <span class="ticket-num">No. <span class="count" data-count="28" data-pad="3">028</span></span>
+            <span class="ticket-foot">Please take a number</span>
+          </div>
+        </figure>
+      </div>
+      <div class="checker" aria-hidden="true"></div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" aria-label="David's at a glance">
+      <div class="wrap stats-grid">
+        <div class="stat reveal">
+          <p class="stat-num"><span class="count" data-count="20" data-suffix="+">20+</span></p>
+          <p class="stat-label">Years of regulars, per Google reviews</p>
+        </div>
+        <div class="stat reveal">
+          <p class="stat-num"><span class="count" data-count="4.6" data-decimals="1">4.6</span><span class="star" aria-hidden="true">★</span></p>
+          <p class="stat-label">Google rating</p>
+        </div>
+        <div class="stat reveal">
+          <p class="stat-num"><span class="count" data-count="124">124</span></p>
+          <p class="stat-label">Google reviews</p>
+        </div>
+        <div class="stat reveal">
+          <p class="stat-num"><span class="count" data-count="7" data-suffix=" AM">7 AM</span></p>
+          <p class="stat-label">Doors open, Tuesday to Saturday</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICES -->
+    <section class="prices" id="prices" aria-labelledby="prices-title">
+      <div class="wrap prices-grid">
+        <div class="prices-intro">
+          <p class="eyebrow reveal">The price board</p>
+          <h2 class="h2 reveal" id="prices-title">Posted prices.<br>No surprises.</h2>
+          <p class="reveal">Every cut and service, priced up front, so you know the total before you sit in the chair. When prices change, this board changes first.</p>
+          <p class="fine reveal">Board updated <time datetime="2026-12">December 2026</time>. <span aria-hidden="true">*</span> Placeholder price for this demo; confirm with the shop.</p>
+        </div>
+
+        <!-- GUESS: only the $28 haircut is confirmed (Google review, Nov 2026). Shop sign also mentions specialty cuts "beginning at $2x". Every other price is a placeholder. -->
+        <div class="board reveal" role="region" aria-label="Price list">
+          <p class="board-head" aria-hidden="true">David's · Prices</p>
+          <dl class="board-list">
+            <div class="board-row"><dt>Haircut</dt><dd>$28</dd></div>
+            <div class="board-row"><dt>Specialty cut &amp; skin fade</dt><dd>from $32<span class="ast" aria-hidden="true">*</span></dd></div>
+            <div class="board-row"><dt>Kids' cut <small>12 &amp; under</small></dt><dd>$24<span class="ast" aria-hidden="true">*</span></dd></div>
+            <div class="board-row"><dt>Seniors &amp; military <small>with ID</small></dt><dd>$25<span class="ast" aria-hidden="true">*</span></dd></div>
+            <div class="board-row"><dt>Beard trim &amp; lineup</dt><dd>$15<span class="ast" aria-hidden="true">*</span></dd></div>
+            <div class="board-row"><dt>Head shave</dt><dd>$30<span class="ast" aria-hidden="true">*</span></dd></div>
+            <div class="board-row"><dt>Hot towel shave</dt><dd>$35<span class="ast" aria-hidden="true">*</span></dd></div>
+            <div class="board-row"><dt>Neck &amp; ear cleanup</dt><dd>$10<span class="ast" aria-hidden="true">*</span></dd></div>
+          </dl>
+          <p class="board-foot">Walk-ins only · first come, first served</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <p class="eyebrow eyebrow-light reveal">How it works</p>
+        <h2 class="h2 reveal" id="how-title">Three steps. Zero apps.</h2>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">01</span>
+            <h3>Walk in</h3>
+            <p>Tuesday to Friday from 7 AM, Saturdays until noon. Early mornings are the quickest.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">02</span>
+            <h3>Take a number</h3>
+            <p>Grab a ticket by the register. Want a certain barber? Tell the front and wait for their chair.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">03</span>
+            <h3>Sit back</h3>
+            <p>Good conversation, the game on TV, and a cut done the way it has been for decades.</p>
+          </li>
+        </ol>
+        <p class="how-note reveal">Running short on time? <a href="tel:+15129301870">Call (512) 930-1870</a> and ask how long the wait is.</p>
+      </div>
+    </section>
+
+    <!-- THE SHOP -->
+    <section class="shop" id="shop" aria-labelledby="shop-title">
+      <div class="wrap">
+        <div class="shop-head">
+          <p class="eyebrow reveal">The shop</p>
+          <h2 class="h2 reveal" id="shop-title">Flags on the wall.<br>Fades in the chair.</h2>
+          <p class="reveal">Every branch of the military hangs over the mirrors, the Texas flag watches the door, and the checkerboard floor has seen a few thousand cuts. It's the kind of place one reviewer called "the old school vibe barber shop."</p>
+        </div>
+        <div class="gallery">
+          <figure class="g g-wide reveal">
+            <img src="assets/img/photos/flag-wall.webp" width="911" height="685" loading="lazy" alt="Waiting area with red and plaid chairs beneath flags of the Army, Marines, Navy, Air Force and Coast Guard, and a Please Take a Number sign.">
+            <figcaption>Every branch on the wall</figcaption>
+          </figure>
+          <figure class="g g-tall reveal">
+            <img src="assets/img/photos/chairs-texas-flag.webp" width="510" height="685" loading="lazy" alt="Row of barber chairs with a mint-green vintage chair in front, red stations, deer mounts and a Texas flag above the front door.">
+            <figcaption>The chairs</figcaption>
+          </figure>
+          <figure class="g g-wide reveal">
+            <img src="assets/img/photos/shop-floor.webp" width="885" height="685" loading="lazy" alt="Long view of the shop's blue and black checkerboard floor, black leather barber chairs, and red-framed mirrors.">
+            <figcaption>That floor</figcaption>
+          </figure>
+          <figure class="g g-tall reveal">
+            <img src="assets/img/photos/storefront.webp" width="510" height="685" loading="lazy" alt="Storefront of David's Barber Shop with its sign, a lit Open sign and a barber pole by the door.">
+            <figcaption>Suite 228, Williamsburg Village</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BARBERS -->
+    <!-- GUESS: names come from Google reviews and station mirrors. Reviews note some barbers left in 2024, so confirm the current crew before launch. -->
+    <section class="crew" aria-labelledby="crew-title">
+      <div class="wrap">
+        <p class="eyebrow reveal">Behind the chairs</p>
+        <h2 class="h2 reveal" id="crew-title">Ask for them by name.</h2>
+        <ul class="crew-list">
+          <li class="barber reveal"><span class="chair" aria-hidden="true">Chair 1</span><h3>Johnny</h3><p>Fades and beard lineups. "Johnny does so well with his fades."</p></li>
+          <li class="barber reveal"><span class="chair" aria-hidden="true">Chair 2</span><h3>Tim</h3><p>The fixer. Turns a bad cut from somewhere else into something you're proud of.</p></li>
+          <li class="barber reveal"><span class="chair" aria-hidden="true">Chair 3</span><h3>Mark</h3><p>Clean blends, great with kids, and good for a conversation about history.</p></li>
+          <li class="barber reveal"><span class="chair" aria-hidden="true">Chair 4</span><h3>Don</h3><p>Decades behind the chair and a regular favorite. Stories and jokes included.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <p class="eyebrow eyebrow-light reveal">From Google reviews</p>
+        <h2 class="h2 reveal" id="reviews-title">Twenty years of regulars.</h2>
+        <div class="quotes">
+          <figure class="quote reveal">
+            <blockquote><p>I've been going here for over 20 years and wouldn't go anywhere else.</p></blockquote>
+            <figcaption>Mike · Google review</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote><p>Regular ole walk in place for men's haircuts. Talented barbers. Great haircuts.</p></blockquote>
+            <figcaption>Google review</figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote><p>Always professional, excellent skills. Highly recommend David's barber shop!</p></blockquote>
+            <figcaption>Customer for about two decades · Google review</figcaption>
+          </figure>
+        </div>
+        <p class="reviews-cta reveal"><a class="btn btn-ghost-light" href="https://www.google.com/maps/search/?api=1&amp;query=David%27s+Barber+Shop+3010+Williams+Dr+Georgetown+TX" target="_blank" rel="noopener noreferrer">Read all reviews on Google<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </div>
+    </section>
+
+    <!-- VISIT -->
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-grid">
+        <div>
+          <p class="eyebrow reveal">Hours &amp; map</p>
+          <h2 class="h2 reveal" id="visit-title">Come on by.</h2>
+          <address class="addr reveal">
+            3010 Williams Dr, Suite 228<br>
+            Georgetown, TX 78628<br>
+            <span class="muted">In Williamsburg Village Center</span>
+          </address>
+          <p class="reveal"><a class="phone" href="tel:+15129301870">(512) 930-1870</a></p>
+          <div class="hero-ctas reveal">
+            <a class="btn btn-red" href="https://www.google.com/maps/dir/?api=1&amp;destination=David%27s+Barber+Shop+3010+Williams+Dr+%23228+Georgetown+TX+78628" target="_blank" rel="noopener noreferrer">Directions<span class="visually-hidden"> (opens Google Maps in a new tab)</span></a>
+            <a class="btn btn-ghost" href="tel:+15129301870">Call now</a>
+          </div>
+        </div>
+        <div class="hours reveal">
+          <table>
+            <caption>Shop hours</caption>
+            <tbody data-hours>
+              <tr data-day="2"><th scope="row">Tuesday</th><td>7:00 AM – 5:00 PM</td></tr>
+              <tr data-day="3"><th scope="row">Wednesday</th><td>7:00 AM – 5:00 PM</td></tr>
+              <tr data-day="4"><th scope="row">Thursday</th><td>7:00 AM – 5:00 PM</td></tr>
+              <tr data-day="5"><th scope="row">Friday</th><td>7:00 AM – 5:00 PM</td></tr>
+              <tr data-day="6"><th scope="row">Saturday</th><td>7:00 AM – 12:00 PM</td></tr>
+              <tr data-day="0"><th scope="row">Sunday</th><td>Closed</td></tr>
+              <tr data-day="1"><th scope="row">Monday</th><td>Closed</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="pole" aria-hidden="true"></div>
+    <div class="wrap footer-inner">
+      <p class="footer-mark" aria-hidden="true">David's</p>
+      <div class="footer-cols">
+        <p>3010 Williams Dr #228<br>Georgetown, TX 78628</p>
+        <p><a href="tel:+15129301870">(512) 930-1870</a><br>Walk-ins only</p>
+        <p>Tue–Fri 7–5<br>Sat 7–noon · Sun &amp; Mon closed</p>
+      </div>
+      <p class="credits">Photos from the shop's public Google Maps listing; swap in the shop's own photos before launch. © <span data-year>2026</span> David's Barber Shop.</p>
+    </div>
+  </footer>
+</body>
+</html>
